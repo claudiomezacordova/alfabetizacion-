@@ -1,0 +1,243 @@
+/* ======================== */
+/* GENERAL Y TIPOGRAFÍA */
+/* ======================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+/* ======================== */
+/* HEADER */
+/* ======================== */
+header {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 1px solid #34495e;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+header p {
+    font-size: 16px;
+    color: #bdc3c7;
+}
+
+/* ======================== */
+/* NAVEGACIÓN */
+/* ======================== */
+nav {
+    background-color: #34495e;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #2c3e50;
+}
+
+nav a {
+    font-weight: 500;
+    font-size: 16px;
+    color: #ecf0f1;
+    padding: 5px 10px;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #3498db;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #3498db;
+    bottom: 0;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::after,
+nav a.activo::after {
+    width: 100%;
+}
+
+/* ======================== */
+/* CONTENIDO PRINCIPAL */
+/* ======================== */
+.contenido {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.contenido:hover {
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    border-left: 4px solid #3498db;
+    padding-left: 10px;
+    font-size: 24px;
+}
+
+h3 {
+    color: #34495e;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+p, li {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* ======================== */
+/* BOTONES */
+/* ======================== */
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* ======================== */
+/* TARJETAS / BLOQUES */
+/* ======================== */
+.card {
+    background: #ecf0f1;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ======================== */
+/* TABLAS */
+/* ======================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #dcdcdc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* ======================== */
+/* PIE DE PÁGINA */
+/* ======================== */
+footer {
+    background-color: #2c3e50;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 40px;
+    border-top: 1px solid #34495e;
+}
+
+/* ======================== */
+/* FORMULARIOS */
+/* ======================== */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #333;
+}
+
+input:focus, textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(52, 152, 219, 0.3);
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+/* ======================== */
+/* RESPONSIVE */
+/* ======================== */
+@media screen and (max-width: 900px) {
+    .contenido {
+        width: 95%;
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
